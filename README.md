@@ -201,6 +201,8 @@ https://github.com/pheralb/svgl
 
 #### Database
 
+##### Relational
+
 <table>
   <tr>
     <td align="center" width="60">
@@ -210,16 +212,29 @@ https://github.com/pheralb/svgl
       <img width="40" height="40" title="PostgreSQL" alt="PostgreSQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
     </td>
     <td align="center" width="60">
-      <img width="40" height="40" title="MySQL" alt="MySQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
-    </td>
-    <td align="center" width="60">
       <img width="40" height="40" title="SQLite" alt="SQLite" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" />
     </td>
     <td align="center" width="60">
-      <img width="40" height="40" title="MongoDB" alt="MongoDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" />
+      <img width="40" height="40" title="ClickHouse" alt="ClickHouse" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/clickhouse/clickhouse-original.svg" />
+    </td>
+    <td  align="center" width="60">
+      <img width="40" height="40" title="DuckDB" alt="DuckDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/duckdb/duckdb-original.svg" />
     </td>
     <td align="center" width="60">
-      <img width="40" height="40" title="ClickHouse" alt="ClickHouse" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/clickhouse/clickhouse-original.svg" />
+      <img width="40" height="40" title="MySQL" alt="MySQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
+    </td>
+  </tr>
+</table>
+
+##### Non-Relational
+
+<table>
+  <tr>
+    <td align="center" width="60">
+      <img width="40" height="40" title="NoSQL" alt="NoSQL" src="https://www.svgrepo.com/show/373547/db.svg" />
+    </td>
+    <td align="center" width="60">
+      <img width="40" height="40" title="MongoDB" alt="MongoDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" />
     </td>
     <td align="center" width="60">
       <img width="40" height="40" title="DynamoDB" alt="DynamoDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dynamodb/dynamodb-original.svg" />
