@@ -49,7 +49,7 @@ npx erkobridee
 
 <br />
 
-## :hammer_and_wrench: Languages and Tools :
+## :hammer_and_wrench: Tech Stack :
 
 <!--
 useful icons/logos repository
