@@ -1,5 +1,5 @@
 <center>
-<img width="100%" title="Personal cover image" alt="Personal cover image" src="assets/erkobridee_cover_image_full.png" />
+<img width="100%" title="Personal cover image" alt="Personal cover image" src="assets/erkobridee_cover_image_banner.png" />
 </center>
 
 ## :man_technologist: About me :
@@ -87,19 +87,19 @@ https://github.com/pheralb/svgl
       <img width="40" height="40" title="pnpm" alt="pnpm" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pnpm/pnpm-original.svg" />
     </td>
     <td align="center" width="60">
-      <img width="40" height="40" title="nx.dev" alt="nx.dev" src="https://github.com/vscode-icons/vscode-icons/raw/master/icons/file_type_light_nx.svg" />
+      <img width="40" height="40" title="Next.js" alt="Next.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" />
     </td>
     <td align="center" width="60">
       <img width="40" height="40" title="Astro" alt="Astro" src="https://www.svgrepo.com/show/373446/astro.svg" />
-    </td>
-    <td align="center" width="60">
-      <img width="40" height="40" title="Next.js" alt="Next.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" />
     </td>
     <td align="center" width="60">
       <img width="40" height="40" title="Vite.js" alt="Vite.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" />
     </td>
     <td align="center" width="60">
       <img width="40" height="40" title="Rollup" alt="Rollup" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rollup/rollup-original.svg" />
+    </td>
+    <td align="center" width="60">
+      <img width="40" height="40" title="nx.dev" alt="nx.dev" src="https://github.com/vscode-icons/vscode-icons/raw/master/icons/file_type_light_nx.svg" />
     </td>
   </tr>
   <tr>
@@ -122,12 +122,6 @@ https://github.com/pheralb/svgl
   </tr>
   <tr>
     <td align="center" width="60">
-      <img width="40" height="40" title="Java" alt="Java" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
-    </td>
-    <td align="center" width="60">
-      <img width="40" height="40" title="Python" alt="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-    </td>
-    <td align="center" width="60">
       <img width="40" height="40" title="Swagger" alt="Swagger" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" />
     </td>
     <td align="center" width="60">
@@ -141,6 +135,23 @@ https://github.com/pheralb/svgl
     </td>
     <td align="center" width="60"></td>
     <td align="center" width="60"></td>
+    <td align="center" width="60"></td>
+    <td align="center" width="60"></td>
+  </tr>
+  <tr>
+    <tr>
+    <td align="center" width="60">
+      <img width="40" height="40" title="Java" alt="Java" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
+    </td>
+    <td align="center" width="60">
+      <img width="40" height="40" title="Python" alt="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+    </td>
+    <td align="center" width="60"></td>
+    <td align="center" width="60"></td>
+    <td align="center" width="60"></td>
+    <td align="center" width="60"></td>
+    <td align="center" width="60"></td>
+    <td align="center" width="60"></td>
   </tr>
 </table>
 
@@ -149,31 +160,18 @@ https://github.com/pheralb/svgl
 <table>
   <tr>
     <td align="center" width="60">
-      <img width="40" height="40" title="JavaScript" alt="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-    </td>
-    <td align="center" width="60">
       <img width="40" height="40" title="TypeScript" alt="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
     </td>
     <td align="center" width="60">
-      <img width="40" height="40" title="HTML5" alt="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+      <img width="40" height="40" title="JavaScript" alt="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
     </td>
+    <td align="center" width="60"></td>
     <td align="center" width="60"></td>
   </tr>
   <tr>
     <td align="center" width="60">
-      <img width="40" height="40" title="CSS3" alt="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+      <img width="40" height="40" title="HTML5" alt="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
     </td>
-    <td align="center" width="60">
-      <img width="40" height="40" title="PostCSS" alt="PostCSS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postcss/postcss-original.svg" />
-    </td>
-    <td align="center" width="60">
-      <img width="40" height="40" title="TailwindCSS" alt="TailwindCSS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
-    </td>
-    <td align="center" width="60">
-      <img width="40" height="40" title="SASS" alt="SASS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" />
-    </td>
-  </tr>
-  <tr>
     <td align="center" width="60">
       <img width="40" height="40" title="Svelte" alt="Svelte" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/svelte/svelte-original.svg" />
     </td>
@@ -183,7 +181,20 @@ https://github.com/pheralb/svgl
     <td align="center" width="60">
       <img width="40" height="40" title="Redux" alt="Redux" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg" />
     </td>
-    <td align="center" width="60"></td>
+  </tr>
+  <tr>
+    <td align="center" width="60">
+      <img width="40" height="40" title="CSS3" alt="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+    </td>
+    <td align="center" width="60">
+      <img width="40" height="40" title="TailwindCSS" alt="TailwindCSS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
+    </td>
+    <td align="center" width="60">
+      <img width="40" height="40" title="PostCSS" alt="PostCSS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postcss/postcss-original.svg" />
+    </td>
+    <td align="center" width="60">
+      <img width="40" height="40" title="SASS" alt="SASS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" />
+    </td>
   </tr>
   <tr>
     <td align="center" width="60">
@@ -303,7 +314,9 @@ https://github.com/pheralb/svgl
     <td align="center" width="60">
       <img width="40" height="40" title="Docker" alt="Docker" src="https://www.svgrepo.com/show/331370/docker.svg" />
     </td>
-    <td align="center" width="60"></td>
+    <td align="center" width="60">
+      <img width="40" height="40" title="Kubernetes" alt="Kubernetes" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-plain-wordmark.svg" />
+    </td>
     <td align="center" width="60"></td>
   </tr>
   <tr>
