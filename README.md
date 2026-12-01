@@ -1,3 +1,7 @@
+<center>
+<img width="100%" title="Personal cover image" alt="Personal cover image" src="assets/erkobridee_cover_image_full.png" />
+</center>
+
 ## :man_technologist: About me :
 
 Hey there! I'm Erko Bridee de Almeida Cabrera, a Brazilian tech enthusiast with a big love for gaming, anime, and electronic tunes. I dove into computer science because I couldn't resist uncovering the secrets behind my favorite games! Lucky me, I'm married to an amazing wife who's not just a fantastic mom but also my biggest supporter. Together, we're raising two incredible daughters, and our family adventures are the highlight of my life. I'm all about soaking up knowledge and enjoying every moment with my loved ones. Let's keep exploring and learning together!
