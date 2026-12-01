@@ -1,5 +1,5 @@
 <center>
-<img width="100%" min-height="302px" title="Personal cover image" alt="Personal cover image" src="assets/erkobridee_cover_image_banner.png" />
+<img style="max-width: 100%; min-height: 302px;" width="100%" title="Personal cover image" alt="Personal cover image" src="assets/erkobridee_cover_image_banner.png" />
 </center>
 
 ## :man_technologist: About me :
