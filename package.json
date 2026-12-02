@@ -1,6 +1,6 @@
 {
   "name": "erkobridee",
-  "version": "1.8.1",
+  "version": "1.8.2",
   "description": "This is my personal Business Card",
   "main": "index.js",
   "bin": {
